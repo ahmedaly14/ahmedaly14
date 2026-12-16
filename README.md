@@ -8,7 +8,7 @@
   <a href="https://ahmedaly14.github.io/MyPortfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-238636?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-Computer Science graduate focused on building reliable backend systems and maintainable web applications with **C#, ASP.NET Core, and SQL Server**. Interested in API design, clean architecture, and practical software engineering.
+Computer Science graduate based in Egypt and Junior .NET Backend Developer focused on building reliable APIs and data-driven applications with **C# and ASP.NET Core**. I apply layered architecture, secure authentication, and structured data access to create maintainable services. My public work includes a media API and a real-time task management application.
 
 **Education:** B.Sc. in Computer Science, Fayoum University  
 **Training:** .NET Web Development, ITI (120 hours) | **Location:** Egypt
@@ -32,15 +32,15 @@ Computer Science graduate focused on building reliable backend systems and maint
 | **Identity & security** | ASP.NET Core Identity, JWT, refresh tokens, role-based authorization |
 | **Tools** | Git, GitHub, Docker, Postman, Swagger / OpenAPI, Visual Studio, VS Code |
 
-## In Progress
-
-### SmartFlow â€” Business Management & Inventory
-
-Business management system for inventory, purchasing, sales, warehouses, suppliers, and customers. Planned stack: ASP.NET Core Web API, .NET 10, Clean Architecture, CQRS / MediatR, SQL Server / EF Core, and JWT authentication.
-
-*In development; no public repository yet.*
-
 ## Public Projects
+
+### Movies API â€” Media Catalog
+
+Layered ASP.NET Core 8 API for movies, TV shows, genres, reviews, and user accounts. Uses MediatR command/query handlers, EF Core with SQL Server, JWT authentication, FluentValidation, logging and caching behaviors, pagination, and unit/integration test projects.
+
+**Stack:** ASP.NET Core 8, MediatR, EF Core, SQL Server, JWT, FluentValidation
+
+[Repository](https://github.com/ahmedaly14/MoviesAPI)
 
 ### TaskFlow â€” Task Management
 
@@ -56,6 +56,14 @@ Product-management API using SQL Server, EF Core, repository abstractions, AutoM
 
 [Repository](https://github.com/ahmedaly14/E-commerce)
 
+## In Progress
+
+### SmartFlow â€” Business Management & Inventory
+
+Planned business management system for inventory, purchasing, sales, warehouses, suppliers, and customers. Planned stack: ASP.NET Core Web API, .NET 10, Clean Architecture, CQRS / MediatR, SQL Server / EF Core, and JWT authentication.
+
+*In development; no public repository yet.*
+
 ## GitHub
 
 <p align="center">
@@ -68,4 +76,6 @@ Product-management API using SQL Server, EF Core, repository abstractions, AutoM
 
 ## Contact
 
-[Email](mailto:ahmed3elsherbiny@gmail.com) Â· [LinkedIn](https://linkedin.com/in/ahmed-elsherbiny-6075243b4) Â· [Portfolio](https://ahmedaly14.github.io/MyPortfolio/) Â· [GitHub](https://github.com/ahmedaly14)
+Open to Junior .NET Backend Developer opportunities.
+
+[Email](mailto:ahmed3elsherbiny@gmail.com) | [LinkedIn](https://linkedin.com/in/ahmed-elsherbiny-6075243b4) | [Portfolio](https://ahmedaly14.github.io/MyPortfolio/) | [GitHub](https://github.com/ahmedaly14)
