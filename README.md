@@ -30,12 +30,41 @@ Computer Science graduate based in Egypt and Junior .NET Backend Developer focus
 </p>
 
 **API development:** ASP.NET Core Web API, ASP.NET MVC, Minimal APIs, RESTful APIs  
-**Backend libraries:** LINQ, MediatR, AutoMapper, FluentValidation, SignalR, Hangfire  
-**Frontend:** Angular, TypeScript, JavaScript, HTML5, CSS3, Bootstrap, Blazor  
-**Data & caching:** SQLite, Redis  
+**Backend libraries:** LINQ, MediatR, AutoMapper, FluentValidation, SignalR, Hangfire
+
+### Frontend
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor" />
+</p>
+
+### Data & Caching
+
+<p align="left">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+</p>
+
 **Architecture & patterns:** Clean Architecture, CQRS, SOLID, OOP, Repository Pattern, Unit of Work, Dependency Injection, MVVM  
 **Identity & security:** ASP.NET Core Identity, JWT authentication, refresh tokens, role-based authorization  
-**Tools:** Git, GitHub, Docker, Postman, Swagger / OpenAPI, Visual Studio, VS Code
+
+### Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger / OpenAPI" />
+  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+</p>
 
 ## Public Projects
 
