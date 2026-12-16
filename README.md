@@ -2,6 +2,10 @@
 
 **Junior .NET Backend Developer | ASP.NET Core | REST API Development**
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;duration=3200&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=32&amp;lines=ASP.NET+Core+%7C+REST+API+Development;Clean+Architecture+%7C+SQL+Server;Building+reliable+backend+systems" alt="Animated focus: ASP.NET Core, clean architecture, and backend development" />
+</p>
+
 <p>
   <a href="https://linkedin.com/in/ahmed-elsherbiny-6075243b4"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ahmed3elsherbiny@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
