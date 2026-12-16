@@ -1,6 +1,6 @@
 # Ahmed Elsherbiny
 
-### Junior .NET Backend Developer Â· ASP.NET Core Â· API Development
+**Junior .NET Backend Developer | ASP.NET Core | REST API Development**
 
 <p>
   <a href="https://linkedin.com/in/ahmed-elsherbiny-6075243b4"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -10,7 +10,8 @@
 
 Computer Science graduate focused on building reliable backend systems and maintainable web applications with **C#, ASP.NET Core, and SQL Server**. Interested in API design, clean architecture, and practical software engineering.
 
-**Education:** B.Sc. in Computer Science, Fayoum University Â· **Training:** .NET Web Development, ITI (120 hours) Â· **Location:** Egypt
+**Education:** B.Sc. in Computer Science, Fayoum University  
+**Training:** .NET Web Development, ITI (120 hours) | **Location:** Egypt
 
 ## Technical Skills
 
