@@ -19,22 +19,23 @@ Computer Science graduate based in Egypt and Junior .NET Backend Developer focus
 
 ## Technical Skills
 
-<p>
+### Core Backend Stack
+
+<p align="left">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/.NET-8%20%2F%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 8 and .NET 10" />
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
-| Area | Technologies |
-|---|---|
-| **Backend** | C#, .NET 8 / .NET 10, ASP.NET Core Web API, ASP.NET MVC, Minimal APIs, REST, EF Core, LINQ, MediatR, AutoMapper, FluentValidation, SignalR, Hangfire |
-| **Frontend** | Angular, TypeScript, JavaScript, HTML5, CSS3, Bootstrap, Blazor |
-| **Data** | SQL Server, SQLite, Redis |
-| **Architecture** | Clean Architecture, CQRS, SOLID, OOP, Repository Pattern, Unit of Work, Dependency Injection, MVVM |
-| **Identity & security** | ASP.NET Core Identity, JWT, refresh tokens, role-based authorization |
-| **Tools** | Git, GitHub, Docker, Postman, Swagger / OpenAPI, Visual Studio, VS Code |
+**API development:** ASP.NET Core Web API, ASP.NET MVC, Minimal APIs, RESTful APIs  
+**Backend libraries:** LINQ, MediatR, AutoMapper, FluentValidation, SignalR, Hangfire  
+**Frontend:** Angular, TypeScript, JavaScript, HTML5, CSS3, Bootstrap, Blazor  
+**Data & caching:** SQLite, Redis  
+**Architecture & patterns:** Clean Architecture, CQRS, SOLID, OOP, Repository Pattern, Unit of Work, Dependency Injection, MVVM  
+**Identity & security:** ASP.NET Core Identity, JWT authentication, refresh tokens, role-based authorization  
+**Tools:** Git, GitHub, Docker, Postman, Swagger / OpenAPI, Visual Studio, VS Code
 
 ## Public Projects
 
