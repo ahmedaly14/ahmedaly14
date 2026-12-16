@@ -15,7 +15,9 @@
 Computer Science graduate based in Egypt focused on full-stack .NET development. I build web applications across **ASP.NET Core APIs, data access, and frontend interfaces**, with an emphasis on maintainable architecture, secure authentication, and practical problem-solving. My public projects include a media API and a real-time task management application.
 
 **Education:** B.Sc. in Computer Science, Fayoum University  
-**Training:** .NET Web Development, ITI (120 hours) | **Location:** Egypt
+**Training:** .NET Web Development, ITI  
+
+| **Location:** Egypt
 
 ## Technical Skills
 
@@ -68,7 +70,7 @@ Computer Science graduate based in Egypt focused on full-stack .NET development.
 
 ## Public Projects
 
-### Movies API â€” Media Catalog
+### Movies API & Media Catalog
 
 Layered ASP.NET Core 8 API for movies, TV shows, genres, reviews, and user accounts. Uses MediatR command/query handlers, EF Core with SQL Server, JWT authentication, FluentValidation, logging and caching behaviors, pagination, and unit/integration test projects.
 
@@ -76,7 +78,7 @@ Layered ASP.NET Core 8 API for movies, TV shows, genres, reviews, and user accou
 
 [Repository](https://github.com/ahmedaly14/MoviesAPI)
 
-### TaskFlow â€” Task Management
+### TaskFlow & Task Management
 
 Full-stack task management application with an ASP.NET Core API and MVC frontend, Identity and JWT authentication, role-based access, and real-time SignalR notifications.
 
@@ -92,7 +94,7 @@ Product-management API using SQL Server, EF Core, repository abstractions, AutoM
 
 ## In Progress
 
-### SmartFlow â€” Business Management & Inventory
+### SmartFlow & Business Management & Inventory
 
 Planned business management system for inventory, purchasing, sales, warehouses, suppliers, and customers. Planned stack: ASP.NET Core Web API, .NET 10, Clean Architecture, CQRS / MediatR, SQL Server / EF Core, and JWT authentication.
 
@@ -110,6 +112,6 @@ Planned business management system for inventory, purchasing, sales, warehouses,
 
 ## Contact
 
-Open to Software Engineer and Full-Stack .NET Developer opportunities.
+<B>Open to Software Engineer and Full-Stack .NET Developer opportunities.<B/>
 
 [Email](mailto:ahmed3elsherbiny@gmail.com) | [LinkedIn](https://linkedin.com/in/ahmed-elsherbiny-6075243b4) | [Portfolio](https://ahmedaly14.github.io/MyPortfolio/) | [GitHub](https://github.com/ahmedaly14)
