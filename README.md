@@ -1,143 +1,241 @@
 # Ahmed Elsherbiny
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Junior+Full-Stack+.NET+Developer;ASP.NET+Core+%7C+Clean+Architecture;Building+Scalable+and+Maintainable+APIs)](https://git.io/typing-svg)
+### Junior .NET Backend Developer | ASP.NET Core | Software Engineering
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Elsherbiny-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmed-elsherbiny-6075243b4)
-[![Email](https://img.shields.io/badge/Email-ahmed3elsherbiny%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmed3elsherbiny@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-58A6FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ahmedaly14.github.io/MyPortfolio/)
+\<p align="center">
+&#x20; \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+&#x20;   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Building+Reliable+Backend+Systems;ASP.NET+Core+%7C+Clean+Architecture;RESTful+APIs+%7C+SQL+Server+%7C+EF+Core;Focused+on+Maintainable+Software](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=22\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=750\&lines=Building+Reliable+Backend+Systems;ASP.NET+Core+%7C+Clean+Architecture;RESTful+APIs+%7C+SQL+Server+%7C+EF+Core;Focused+on+Maintainable+Software)" alt="Typing SVG" />
+&#x20; \</a>
+\</p>
 
-**Location:** Egypt  
-**Education:** B.Sc. in Computer Science â€” Al Fayoum University  
-**Training:** .NET Web Development â€” ITI (120 Hours)
+\<p align="center">
+&#x20; \<a href="[https://linkedin.com/in/ahmed-elsherbiny-6075243b4](https://linkedin.com/in/ahmed-elsherbiny-6075243b4)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:ahmed3elsherbiny\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
+&#x20; \<a href="[https://ahmedaly14.github.io/MyPortfolio/](https://ahmedaly14.github.io/MyPortfolio/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Explore-238636?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-238636?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio" />
+&#x20; \</a>
+\</p>
 
 ---
 
-## About
+## About Me
 
-Junior Full-Stack .NET Developer focused on backend development with ASP.NET Core. I enjoy designing maintainable APIs, applying clean architecture and proven design patterns, and building database-backed applications with authentication and role-based authorization.
+I'm a Computer Science graduate and Junior .NET Developer focused on backend engineering and building maintainable web applications.
 
-- Building scalable REST APIs and full-stack web applications
-- Applying Clean Architecture, CQRS, SOLID, and separation of concerns
-- Working with Entity Framework Core, SQL Server, and secure authentication
-- Continuously improving engineering fundamentals and production readiness
+My primary interest is developing reliable backend systems using **C#, ASP.NET Core, SQL Server, and Entity Framework Core**.
+
+I focus on writing clean, structured code and applying software engineering principles to solve real-world problems.
+
+- Designing and developing RESTful APIs using ASP.NET Core.
+- Applying Clean Architecture, SOLID principles, and CQRS.
+- Implementing authentication and authorization using ASP.NET Core Identity and JWT.
+- Building database-driven applications with SQL Server and EF Core.
+- Writing unit and integration tests to improve software reliability.
+- Exploring Docker, CI/CD, and modern software development practices.
+
+**Education:** B.Sc. in Computer Science — Fayoum University
+**Training:** .NET Web Development — Information Technology Institute (ITI)
+**Location:** Egypt
 
 ---
 
-## Technology Stack
+## Technical Skills
 
 ### Backend Development
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-512BD4?style=flat-square\&logo=csharp\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white](https://img.shields.io/badge/.NET-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white](https://img.shields.io/badge/SignalR-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)" />
+\</p>
 
-**C# Â· .NET 8 / .NET 10 Â· ASP.NET Core Web API Â· ASP.NET MVC Â· Minimal APIs Â· RESTful APIs Â· Entity Framework Core Â· LINQ Â· MediatR Â· AutoMapper Â· FluentValidation Â· SignalR Â· Hangfire**
+`C#` · `.NET 8 / .NET 10` · `ASP.NET Core Web API` · `ASP.NET MVC` · `Minimal APIs` · `RESTful APIs` · `Entity Framework Core` · `LINQ` · `MediatR` · `AutoMapper` · `FluentValidation`
 
 ### Frontend Development
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white](https://img.shields.io/badge/Angular-DD0031?style=flat-square\&logo=angular\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square\&logo=bootstrap\&logoColor=white)" />
+\</p>
 
-### Databases & Caching
+`Angular` · `TypeScript` · `JavaScript` · `HTML5` · `CSS3` · `Bootstrap`
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+### Databases
 
-### Architecture & Security
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white](https://img.shields.io/badge/Redis-DC382D?style=flat-square\&logo=redis\&logoColor=white)" />
+\</p>
 
-**Architecture:** Clean Architecture Â· CQRS Â· SOLID Principles Â· Repository Pattern Â· Unit of Work Â· Dependency Injection Â· MVVM Â· OOP  
-**Authentication:** ASP.NET Core Identity Â· JWT Authentication Â· Refresh Tokens Â· Role-Based Authorization
+`SQL Server` · `SQLite` · `Redis`
 
-### Tools & Workflow
+### Software Engineering & Architecture
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+- Clean Architecture
+- CQRS and MediatR
+- SOLID Principles
+- Object-Oriented Programming
+- Design Patterns
+- Repository Pattern
+- Dependency Injection
+- MVVM
+- Separation of Concerns
+
+### Authentication & Security
+
+- ASP.NET Core Identity
+- JWT Authentication
+- Refresh Token Management
+- Role-Based Authorization
+
+### Tools & Development Workflow
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=flat-square\&logo=postman\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square\&logo=swagger\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square\&logo=visualstudio\&logoColor=white)" />
+\</p>
+
+`Git` · `GitHub` · `Docker` · `Postman` · `Swagger / OpenAPI` · `Visual Studio` · `VS Code`
 
 ---
 
 ## Featured Projects
 
-### SmartFlow â€” Business Management & Inventory System
+### 1. SmartFlow — Business Management & Inventory System
 
-**Technology:** ASP.NET Core Web API Â· Clean Architecture Â· CQRS / MediatR Â· SQL Server / EF Core Â· JWT Â· Redis Â· SignalR Â· Hangfire
+**Backend-focused business management platform**
 
-Business management platform covering inventory, purchasing, sales, suppliers, and customers. Designed around maintainable service boundaries and backend patterns for scalable operations.
+`ASP.NET Core Web API` ` .NET 10` `Clean Architecture` `CQRS` `MediatR` `SQL Server` `EF Core` `JWT`
 
-> Public repository not currently linked.
+A business management system designed to organize core business operations through a structured and maintainable backend architecture.
 
----
+**Core Modules:**
 
-### Online Clinic Management System
+- Inventory and stock management.
+- Product and category management.
+- Warehouse operations.
+- Purchasing and sales management.
+- Supplier and customer management.
+- Authentication and role-based authorization.
 
-**Technology:** ASP.NET Core Â· Entity Framework Core Â· SQL Server Â· ASP.NET Core Identity
+**Engineering Focus:**
 
-Clinic management application with Admin, Doctor, and Patient roles, including appointment booking and management.
+- Modular Monolith architecture.
+- Clean Architecture and separation of concerns.
+- CQRS with MediatR.
+- Entity Framework Core and SQL Server.
+- Secure authentication and authorization.
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaly14/OnlineClinic)
-
----
-
-### Gym Management Desktop Application
-
-**Technology:** WPF Â· .NET 8 Â· C# Â· EF Core Â· SQL Server Â· MVVM Â· Clean Architecture
-
-Desktop application for organizing gym operations using WPF and the MVVM pattern.
-
-> Public repository not currently linked.
-
----
-
-## Verified Public Projects
-
-### TaskFlow â€” Task Management System
-
-A full-stack .NET application with a REST API, MVC frontend, Identity authentication, JWT authorization, role-based access, SignalR notifications, and Entity Framework Core.
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaly14/TaskManagement)
-
-### E-Commerce API
-
-RESTful product API built with ASP.NET Core, SQL Server, Entity Framework Core, repository abstractions, AutoMapper, and FluentValidation.
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaly14/E-commerce)
-
-### Ad Maker
-
-.NET 10 API and Docker workflow with unit and integration tests, Entity Framework Core, SQL Server, and CI automation.
-
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedaly14/ad-maker)
+**Repository:** Currently under development / not publicly linked.
 
 ---
 
-## GitHub Analytics
+### 2. Ad Maker — Advertisement Creation Platform
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ahmedaly14&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedaly14&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
-</p>
+**Modern .NET backend application**
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ahmedaly14&theme=github-dark-blue&hide_border=true" />
-</p>
+` .NET 10` `ASP.NET Core` `Entity Framework Core` `SQL Server` `Docker` `Unit Testing` `Integration Testing` `CI/CD`
+
+A backend-oriented application developed with an emphasis on maintainable code, automated testing, and containerized development workflows.
+
+**Key Technical Areas:**
+
+- RESTful API development.
+- Database integration using EF Core.
+- Unit and integration testing.
+- Docker-based development workflow.
+- Automated CI workflows.
+
+[**View Repository →**](https://github.com/ahmedaly14/ad-maker)
 
 ---
 
-## Contact
+### 3. TaskFlow — Task Management System
 
-- **Email:** [ahmed3elsherbiny@gmail.com](mailto:ahmed3elsherbiny@gmail.com)
-- **LinkedIn:** [Ahmed Elsherbiny](https://linkedin.com/in/ahmed-elsherbiny-6075243b4)
-- **GitHub:** [github.com/ahmedaly14](https://github.com/ahmedaly14)
-- **Portfolio:** [ahmedaly14.github.io/MyPortfolio](https://ahmedaly14.github.io/MyPortfolio/)
+**Full-Stack Task Management Application**
+
+`ASP.NET Core` `MVC` `Identity` `JWT` `SignalR` `EF Core`
+
+A task management application combining backend services and an MVC frontend.
+
+**Features:**
+
+- User authentication and authorization.
+- Role-based access control.
+- Task management.
+- Real-time notifications using SignalR.
+- Database management with Entity Framework Core.
+
+[**View Repository →**](https://github.com/ahmedaly14/TaskManagement)
+
+---
+
+### 4. E-Commerce API
+
+**RESTful E-Commerce Backend**
+
+`ASP.NET Core Web API` `SQL Server` `EF Core` `Repository Pattern` `AutoMapper` `FluentValidation`
+
+A RESTful API designed to manage e-commerce products and related data.
+
+**Technical Highlights:**
+
+- RESTful API endpoints.
+- Entity Framework Core integration.
+- Repository abstractions.
+- Object mapping with AutoMapper.
+- Request validation using FluentValidation.
+
+[**View Repository →**](https://github.com/ahmedaly14/E-commerce)
+
+---
+
+### 5. Online Clinic Management System
+
+**Healthcare Management Application**
+
+`ASP.NET Core` `Entity Framework Core` `SQL Server` `ASP.NET Core Identity`
+
+An application designed to manage clinic operations and interactions between different user roles.
+
+**Features:**
+
+- Admin, Doctor, and Patient roles.
+- Appointment booking and management.
+- Identity-based authentication.
+- Database-driven application architecture.
+
+[**View Repository →**](https://github.com/ahmedaly14/OnlineClinic)
+
+---
+
+## GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ahmedaly14&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=ahmedaly14\&show_icons=true\&theme=github_dark\&hide_border=true)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedaly14&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedaly14\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" alt="Most Used Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=ahmedaly14&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=ahmedaly14\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+
+---
+
+## Let's Connect
+
+I'm interested in Junior .NET Developer and Backend Developer opportunities where I can contribute, learn from experienced engineers, and build reliable software.
+
+\<p align="center">   \<a href="mailto\:ahmed3elsherbiny\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/ahmed-elsherbiny-6075243b4](https://linkedin.com/in/ahmed-elsherbiny-6075243b4)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/ahmedaly14](https://github.com/ahmedaly14)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   \<i>Building better software, one project at a time.\</i> \</p>
