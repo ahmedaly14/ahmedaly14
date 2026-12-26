@@ -105,8 +105,8 @@ Planned business management system for inventory, purchasing, sales, warehouses,
 Two good places to start: [MoviesAPI](https://github.com/ahmedaly14/MoviesAPI), a four-layer ASP.NET Core 8 API with CQRS, JWT and tests, and [TaskFlow](https://github.com/ahmedaly14/TaskManagement), the full-stack counterpart.
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ahmedaly14&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedaly14&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used languages" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmedaly14&theme=github_dark" alt="GitHub statistics" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ahmedaly14&theme=github_dark" alt="Most used languages" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ahmedaly14&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
