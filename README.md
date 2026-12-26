@@ -17,7 +17,7 @@ Computer Science graduate based in Egypt focused on full-stack .NET development.
 **Education:** B.Sc. in Computer Science, Fayoum University  
 **Training:** .NET Web Development, ITI  
 
-| **Location:** Egypt
+**Location:** Egypt
 
 ## Technical Skills
 
@@ -102,6 +102,8 @@ Planned business management system for inventory, purchasing, sales, warehouses,
 
 ## GitHub
 
+Two good places to start: [MoviesAPI](https://github.com/ahmedaly14/MoviesAPI), a four-layer ASP.NET Core 8 API with CQRS, JWT and tests, and [TaskFlow](https://github.com/ahmedaly14/TaskManagement), the full-stack counterpart.
+
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=ahmedaly14&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedaly14&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most used languages" />
@@ -112,6 +114,6 @@ Planned business management system for inventory, purchasing, sales, warehouses,
 
 ## Contact
 
-<B>Open to Software Engineer and Full-Stack .NET Developer opportunities.<B/>
+<b>Open to Software Engineer and Full-Stack .NET Developer opportunities.</b>
 
 [Email](mailto:ahmed3elsherbiny@gmail.com) | [LinkedIn](https://linkedin.com/in/ahmed-elsherbiny-6075243b4) | [Portfolio](https://ahmedaly14.github.io/MyPortfolio/) | [GitHub](https://github.com/ahmedaly14)
