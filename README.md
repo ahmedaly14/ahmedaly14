@@ -12,7 +12,7 @@
   <a href="https://ahmedaly14.github.io/MyPortfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit-238636?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-Computer Science graduate based in Egypt focused on full-stack .NET development. I build web applications across **ASP.NET Core APIs, data access, and frontend interfaces**, with an emphasis on maintainable architecture, secure authentication, and practical problem-solving. My public projects include a media API and a real-time task management application.
+Computer Science graduate based in Egypt focused on full-stack .NET development. I build web applications end to end — **ASP.NET Core APIs, data access, and Angular front ends** — with an emphasis on maintainable architecture, secure authentication, and getting things deployed. My projects are running live: a tutoring app for private tutors, an e-commerce site for a client, an inventory and invoicing system, and a media API.
 
 **Education:** B.Sc. in Computer Science, Fayoum University  
 **Training:** .NET Web Development, ITI  
@@ -68,17 +68,43 @@ Computer Science graduate based in Egypt focused on full-stack .NET development.
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
 </p>
 
-## Public Projects
+## Live Projects
 
-### Movies API & Media Catalog
+### Kashkool · attendance and fees for private tutors
 
-Layered ASP.NET Core 8 API for movies, TV shows, genres, reviews, and user accounts. Uses MediatR command/query handlers, EF Core with SQL Server, JWT authentication, FluentValidation, logging and caching behaviors, pagination, and unit/integration test projects.
+Arabic-first, RTL app for private tutors and small tutoring centres. Attendance is one tap per student, the month view shows who paid and who still owes with a WhatsApp reminder to the parent, and each student gets a read-only link parents can open without logging in. Groups and schedules, grades and exams, late and make-up sessions, and monthly Arabic PDF reports.
 
-**Stack:** ASP.NET Core 8, MediatR, EF Core, SQL Server, JWT, FluentValidation
+**Stack:** ASP.NET Core 8, Clean Architecture, CQRS / MediatR, EF Core, JWT, Angular 18
 
-[Repository](https://github.com/ahmedaly14/MoviesAPI)
+[Live app](https://kashkool-kthz.onrender.com) · [Repository](https://github.com/ahmedaly14/kashkool)
 
-### TaskFlow & Task Management
+### Hawash Doors · e-commerce site for a client
+
+Site for a doors showroom in Qotour, Egypt: an Arabic RTL catalog of armored, wooden and Turkish doors with search and category filters, a gallery and WhatsApp contact, and an admin dashboard for products and images behind a login.
+
+**Stack:** Angular, ASP.NET Core, SQL Server, deployed on MonsterASP
+
+[Live site](https://hawashdoors.runasp.net) · Client project, repository kept private
+
+### SmartFlow · business management and inventory
+
+Invoices, stock, purchasing, sales, customers, suppliers and warehouses. Stock is modelled as domain logic — available = quantity − reserved, a sales order reserves stock and refuses the order when it is short, and every movement writes an immutable stock transaction.
+
+**Stack:** ASP.NET Core 10, Clean Architecture, CQRS / MediatR, EF Core, SQL Server, Identity, SignalR, Hangfire, Redis, xUnit, Angular
+
+[Live demo](https://smartflow-3p3s.onrender.com) · [Repository](https://github.com/ahmedaly14/SmartFlow)
+
+### MoviesAPI · media catalog API
+
+Four-layer ASP.NET Core 8 API for movies, TV shows, people and reviews: 55 endpoints, one MediatR handler per use case, JWT with rotating refresh tokens, and 23 tests.
+
+**Stack:** ASP.NET Core 8, MediatR, EF Core, SQL Server, JWT, Docker, GitHub Actions
+
+[Swagger](https://moviesapi-7856.onrender.com/swagger) · [Repository](https://github.com/ahmedaly14/MoviesAPI)
+
+## Other Public Projects
+
+### TaskFlow · task management
 
 Full-stack task management application with an ASP.NET Core API and MVC frontend, Identity and JWT authentication, role-based access, and real-time SignalR notifications.
 
@@ -92,17 +118,25 @@ Product-management API using SQL Server, EF Core, repository abstractions, AutoM
 
 [Repository](https://github.com/ahmedaly14/E-commerce)
 
-## In Progress
+### Real-Time Chat App
 
-### SmartFlow & Business Management & Inventory
+SignalR chat with private and group messaging, presence and typing indicators, on a Blazor Server front end.
 
-Planned business management system for inventory, purchasing, sales, warehouses, suppliers, and customers. Planned stack: ASP.NET Core Web API, .NET 10, Clean Architecture, CQRS / MediatR, SQL Server / EF Core, and JWT authentication.
+**Stack:** ASP.NET Core, SignalR, Blazor
 
-*In development; no public repository yet.*
+[Repository](https://github.com/ahmedaly14/MultiChat)
+
+### JWT Auth API
+
+Authentication template for new ASP.NET Core APIs: JWT with refresh tokens, role-based authorization, email confirmation and Google OAuth.
+
+**Stack:** ASP.NET Core 8, JWT, OAuth, Serilog
+
+[Repository](https://github.com/ahmedaly14/JwtAuthApi)
 
 ## GitHub
 
-Two good places to start: [MoviesAPI](https://github.com/ahmedaly14/MoviesAPI), a four-layer ASP.NET Core 8 API with CQRS, JWT and tests, and [TaskFlow](https://github.com/ahmedaly14/TaskManagement), the full-stack counterpart.
+Three good places to start: [Kashkool](https://github.com/ahmedaly14/kashkool), the Arabic RTL tutoring app in production, [SmartFlow](https://github.com/ahmedaly14/SmartFlow), a CQRS inventory system, and [MoviesAPI](https://github.com/ahmedaly14/MoviesAPI), a four-layer API with tests.
 
 <p align="center">
   <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmedaly14&theme=github_dark" alt="GitHub statistics" />
